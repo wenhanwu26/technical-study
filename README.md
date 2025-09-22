@@ -16,19 +16,6 @@
 
 ### Environment Setup
 ```bash
-# Development Environment
-- [ ] VS Code with LeetCode extension
-- [ ] Git configured with SSH keys
-- [ ] Python 3.9+ / Java 11+ / Your language
-- [ ] Docker Desktop installed
-- [ ] AWS Free Tier account
-
-# Learning Resources
-- [ ] NeetCode Pro subscription ($30/month)
-- [ ] DesignGurus all-access ($79/month)
-- [ ] LeetCode Premium (optional, $35/month)
-- [ ] Pramp account (free mocks)
-
 # Portfolio Project Init
 git init distributed-social-platform
 ├── README.md
