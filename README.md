@@ -52,87 +52,74 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 ## 📅 PHASE 1: FOUNDATIONS (Weeks 1-6)
 *Master fundamental patterns, build confidence*
 
-### 🗓 Week 1: Arrays, Hashing & Two Pointers
+### 🗓 Week 1 — Arrays, Hashing & Two Pointers
 **Goal: Solve mediums in 30 minutes**
 
-#### Monday (Day 1)
-**Morning Session (90 mins)**
-- [ ] #217 Contains Duplicate (E) - 15 min
-- [ ] #242 Valid Anagram (E) - 15 min  
-- [ ] #1 Two Sum (E) - 20 min
-- [ ] Review all three solutions, identify HashMap pattern
+#### Monday (Day 1) — *Morning (90m)*
+- [ ] #217 Contains Duplicate (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-217%5D%20Contains%20Duplicate%20%28E%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fcontains-duplicate%0APattern%3A%20HashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #242 Valid Anagram (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-242%5D%20Valid%20Anagram%20%28E%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fvalid-anagram%0APattern%3A%20HashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1 Two Sum (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-001%5D%20Two%20Sum%20%28E%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Ftwo-sum%0APattern%3A%20HashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] Review: identify the **HashMap** pattern across the three — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNotes%5D%20HashMap%20pattern%20review&body=Write%20a%20one-page%20note%3A%20template%2C%20pitfalls%2C%20edge%20cases%2C%20Big-O.)
 
-**Evening Session (90 mins)**
-- [ ] Read: DesignGurus "System Design Fundamentals" Ch 1-2
-- [ ] Practical: Set up Git hooks for code formatting
-- [ ] Behavioral: Write STAR story #1 (biggest technical challenge)
+**Evening (90m)**
+- [ ] Read: **DG – System Design Fundamentals Ch 1–2** — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BSD%20Reading%5D%20DG%3A%20SDF%20Ch%201%E2%80%932&body=Notes%3A%20latency%20vs%20throughput%2C%20scalability%20vs%20performance%2C%20consistency%20models.)
+- [ ] Practical: set up Git hooks (format/lint) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BLab%5D%20Git%20hooks%20%28pre-commit%29&body=Install%20pre-commit.%20Run%20black%2Fprettier%20on%20commit.%20Add%20instructions%20%2B%20examples.)
+- [ ] Behavioral: **STAR #1** (biggest technical challenge) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BBehavioral%5D%20STAR%20Story%20%231&body=Situation%2C%20Task%2C%20Action%2C%20Result%20bullets.%20Max%20200%20words.)
 
-#### Tuesday (Day 2)
-**Morning Session**
-- [ ] #49 Group Anagrams (M) - 30 min
-- [ ] #347 Top K Frequent Elements (M) - 30 min
-- [ ] #128 Longest Consecutive Sequence (M) - 30 min
+#### Tuesday (Day 2) — *Morning*
+- [ ] #49 Group Anagrams (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-049%5D%20Group%20Anagrams%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fgroup-anagrams%0APattern%3A%20HashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #347 Top K Frequent Elements (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-347%5D%20Top%20K%20Frequent%20Elements%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Ftop-k-frequent-elements%0APattern%3A%20Heap%2FHashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #128 Longest Consecutive Sequence (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-128%5D%20Longest%20Consecutive%20Sequence%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Flongest-consecutive-sequence%0APattern%3A%20HashSet%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Evening Session**
-- [ ] System Design: Understand Load Balancing (round-robin, least connections)
-- [ ] Draw: Simple load balancer with 3 backend servers
-- [ ] Code: Implement round-robin load balancer in Python
+**Evening**
+- [ ] SD: **Load Balancing** (RR, least-connections) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BSD%5D%20Load%20Balancing%20notes&body=Compare%20RR%2C%20LC%2C%20weighted.%20Where%20ALB%20vs%20NLB%20fits.%20Tradeoffs.)
+- [ ] Draw: LB diagram (3 backends) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BSD%20Diagram%5D%20LB%20with%203%20backends&body=Attach%20Mermaid%20or%20image.%20Add%20pros%2Fcons%20bullets.)
+- [ ] Code: round-robin LB in Python — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BLab%5D%20Round-robin%20LB%20in%20Python&body=Implement%2C%20benchmark%2C%20add%20README.)
 
-#### Wednesday (Day 3)
-**Morning Session**
-- [ ] #238 Product of Array Except Self (M) - 30 min
-- [ ] #36 Valid Sudoku (M) - 30 min
-- [ ] #271 Encode/Decode Strings (M) - 30 min
+#### Wednesday (Day 3) — *Morning*
+- [ ] #238 Product of Array Except Self (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-238%5D%20Product%20of%20Array%20Except%20Self%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fproduct-of-array-except-self%0APattern%3A%20Prefix%2FSuffix%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #36 Valid Sudoku (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-036%5D%20Valid%20Sudoku%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fvalid-sudoku%0APattern%3A%20HashSet%2FValidation%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #271 Encode/Decode Strings (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-271%5D%20Encode%2FDecode%20Strings%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fencode-and-decode-strings%0APattern%3A%20Custom%20serialization%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Evening Session**
-- [ ] System Design: Caching fundamentals (cache-aside, write-through)
-- [ ] Practical: Implement LRU cache from scratch
-- [ ] Review NeetCode videos for today's problems
+**Evening**
+- [ ] SD: **Caching fundamentals** (cache-aside, write-through) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BSD%20Notes%5D%20Caching%20fundamentals&body=Compare%20strategies%2C%20evictions%2C%20stampede%20protections.)
+- [ ] Practical: implement **LRU** from scratch — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BLab%5D%20LRU%20Cache%20from%20scratch&body=Include%20tests%2C%20benchmarks%2C%20Big-O%20notes.)
+- [ ] Review NeetCode videos — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BReview%5D%20Videos%20for%20today%E2%80%99s%20problems&body=Key%20takeaways%2C%20pitfalls%2C%20alt%20solutions.)
 
-#### Thursday (Day 4)
-**Two Pointers Focus**
-- [ ] #125 Valid Palindrome (E) - 15 min
-- [ ] #167 Two Sum II (M) - 25 min
-- [ ] #15 3Sum (M) - 35 min
-- [ ] #11 Container With Most Water (M) - 30 min
+#### Thursday (Day 4) — *Two Pointers Focus*
+- [ ] #125 Valid Palindrome (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-125%5D%20Valid%20Palindrome%20%28E%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fvalid-palindrome%0APattern%3A%20Two%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #167 Two Sum II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-167%5D%20Two%20Sum%20II%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Ftwo-sum-ii-input-array-is-sorted%0APattern%3A%20Two%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C)
+- [ ] #15 3Sum (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-015%5D%203Sum%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2F3sum%0APattern%3A%20Two%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C)
+- [ ] #11 Container With Most Water (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-011%5D%20Container%20With%20Most%20Water%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fcontainer-with-most-water%0APattern%3A%20Two%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C)
 
-**Evening Session**
-- [ ] System Design: Database basics (SQL vs NoSQL)
-- [ ] Practical: Set up PostgreSQL with Docker
-- [ ] Behavioral: Write STAR story #2 (conflict resolution)
+**Evening**
+- [ ] SD: **SQL vs NoSQL** — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BSD%20Notes%5D%20SQL%20vs%20NoSQL&body=When%20to%20choose%20each%3B%20indexes%2C%20replication%2C%20sharding.)
+- [ ] Practical: Postgres in Docker — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BLab%5D%20Postgres%20in%20Docker&body=Compose%20file%2C%20migrations%2C%20basic%20queries%2C%20EXPLAIN%20ANALYZE.)
+- [ ] Behavioral: **STAR #2** — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BBehavioral%5D%20STAR%20Story%20%232&body=Situation%2FTask%2FAction%2FResult%20bullet%20points.)
 
-#### Friday (Day 5)
-**Mixed Practice + Design Problem**
-- [ ] #42 Trapping Rain Water (H) - 45 min
-- [ ] #659 Encode and Decode Strings (M) - 30 min
-- [ ] **NEW**: #380 Insert Delete GetRandom O(1) (M) - 30 min
+#### Friday (Day 5) — *Mixed + Design*
+- [ ] #42 Trapping Rain Water (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-042%5D%20Trapping%20Rain%20Water%20%28H%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Ftrapping-rain-water%0APattern%3A%20Two%20Pointers%2FStack%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C)
+- [ ] #659 Encode/Decode Strings (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-659%5D%20Encode%2FDecode%20Strings%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Fencode-and-decode-strings%0APattern%3A%20Custom%20serialization%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C)
+- [ ] **NEW**: #380 Insert Delete GetRandom O(1) (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-380%5D%20Insert%20Delete%20GetRandom%20O%281%29%20%28M%29&body=Link%3A%20https%3A%2F%2Fneetcode.io%2Fproblems%2Finsert-delete-getrandom-o1%0APattern%3A%20HashMap%20%2B%20Array%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85%2F%E2%9A%A0%EF%B8%8F%2F%E2%9D%8C)
 
-**Practical Lab Day**
-```python
-# Build: API Rate Limiter
-- Token bucket algorithm
-- Redis for distributed counting  
-- 95% test coverage
-- Performance: 10K requests/sec
-- Document with architecture diagram
-```
+**Practical Lab**
+- [ ] **Build: API Rate Limiter** (token bucket + Redis, tests, 10K rps, diagram) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BLab%5D%20API%20Rate%20Limiter%20%28Redis%2C%20token%20bucket%29&body=Perf%20goal%3A%2010K%20rps.%20Add%20Grafana%20screens%2C%20k6%20script%2C%20tradeoffs.)
 
 #### Weekend
 **Saturday**
-- [ ] Mock coding interview on Pramp (45 min)
-- [ ] Review week's problems (30 min)
-- [ ] Redo 3 problems you struggled with
+- [ ] Mock coding interview (Pramp, 45m) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BMock%5D%20Coding%20Interview%20%28Week%201%29&body=Notes%3A%20questions%2C%20mistakes%2C%20next%20steps.)
+- [ ] Review week + redo 3 hardest — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BReview%5D%20Week%201%20retro&body=Top%203%20wins%20%2F%203%20improvements%3B%20redo%20list%20with%20dates.)
 
 **Sunday**
-- [ ] Portfolio: Set up CI/CD pipeline
-- [ ] Read: High Scalability blog (1 article)
-- [ ] Plan next week's schedule
+- [ ] CI/CD pipeline setup — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BLab%5D%20CI%2FCD%20pipeline&body=Add%20workflow%2C%20branch%20rules%2C%20status%20checks.)
+- [ ] Read: **High Scalability** (1 article) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BReading%5D%20High%20Scalability%20blog&body=Link%3A%20%28paste%20article%20URL%29.%20Write%205%20bullets%20on%20takeaways.)
+- [ ] Plan next week — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BPlan%5D%20Week%202%20setup&body=Draft%20targets%2C%20problems%2C%20design.%20Open%20issues%20ahead%20of%20time.)
 
-**Week 1 Deliverables:**
-✅ 20 problems solved (arrays/hashing/two pointers)
-✅ Rate limiter with Redis running
-✅ 2 behavioral stories documented
-✅ Load balancer diagram created
+**Week 1 Deliverables**
+- [ ] 20 problems solved  
+- [ ] Rate limiter running  
+- [ ] 2 behavioral stories  
+- [ ] LB diagram  
 
 ---
 
