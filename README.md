@@ -123,53 +123,47 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 
 ---
 
-### 🗓 Week 2: Sliding Window & Stack
+## 🗓 Week 2 — Sliding Window & Stack
 **Goal: Recognize patterns within 5 minutes**
 
-#### Monday (Day 6)
-**Sliding Window Basics**
-- [ ] #121 Best Time to Buy/Sell Stock (E) - 20 min
-- [ ] #3 Longest Substring Without Repeating (M) - 30 min
-- [ ] #424 Longest Repeating Character Replacement (M) - 35 min
+### Monday (Day 6) — Sliding Window Basics
+- [ ] #121 Best Time to Buy/Sell Stock (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-121%5D%20Best%20Time%20to%20Buy/Sell%20Stock%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Sliding%20Window%20/%20Prefix%20Min%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #003 Longest Substring Without Repeating Characters (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-003%5D%20Longest%20Substring%20Without%20Repeating%20Characters%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Sliding%20Window%20%2B%20Set/Map%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #424 Longest Repeating Character Replacement (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-424%5D%20Longest%20Repeating%20Character%20Replacement%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Sliding%20Window%20%2B%20Count%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design Study**
-- [ ] Design URL Shortener - Part 1 (requirements, capacity)
-- [ ] Calculate storage needs for 100M URLs/day
+- [ ] Design URL Shortener – Part 1 (requirements, capacity) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20URL%20Shortener%20%E2%80%93%20Part%201%20%28requirements%2C%20capacity%29&body=Capacity%20estimations%2C%20traffic%2C%20storage/day)
+- [ ] Calculate storage needs for 100M URLs/day — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Calculate%20storage%20needs%20for%20100M%20URLs/day&body=Assumptions%2C%20key%20formulas%2C%20trade-offs)
 
-#### Tuesday (Day 7)
-**Advanced Sliding Window**
-- [ ] #567 Permutation in String (M) - 35 min
-- [ ] #438 Find All Anagrams (M) - 30 min
-- [ ] #76 Minimum Window Substring (H) - 45 min
+### Tuesday (Day 7) — Advanced Sliding Window
+- [ ] #567 Permutation in String (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-567%5D%20Permutation%20in%20String%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Sliding%20Window%20%2B%20Frequency%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #438 Find All Anagrams in a String (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-438%5D%20Find%20All%20Anagrams%20in%20a%20String%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Sliding%20Window%20%2B%20Frequency%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #076 Minimum Window Substring (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-076%5D%20Minimum%20Window%20Substring%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Sliding%20Window%20%2B%20Counter%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Implement consistent hashing in Python
-- [ ] Test with node additions/removals
+- [ ] Implement consistent hashing in Python — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20consistent%20hashing%20in%20Python&body=Ring%20size%2C%20virtual%20nodes%3B%20include%20benchmarks)
 
-#### Wednesday (Day 8)
-**Stack Fundamentals**
-- [ ] #20 Valid Parentheses (E) - 15 min
-- [ ] #155 Min Stack (M) - 25 min
-- [ ] #150 Evaluate RPN (M) - 30 min
-- [ ] #22 Generate Parentheses (M) - 30 min
+### Wednesday (Day 8) — Stack Fundamentals
+- [ ] #020 Valid Parentheses (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-020%5D%20Valid%20Parentheses%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Stack%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #155 Min Stack (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-155%5D%20Min%20Stack%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Two%20stacks%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #150 Evaluate Reverse Polish Notation (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-150%5D%20Evaluate%20Reverse%20Polish%20Notation%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Stack%20eval%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #022 Generate Parentheses (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-022%5D%20Generate%20Parentheses%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20/%20Stack%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design URL Shortener - Part 2 (API design, database schema)
-- [ ] Choose between NoSQL vs SQL, justify
+- [ ] Design URL Shortener – Part 2 (API design, schema) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20URL%20Shortener%20%E2%80%93%20Part%202%20%28API%20design%2C%20schema%29&body=Endpoints%2C%20DB%20schema%2C%20indexes%2C%20rate%20limits)
 
-#### Thursday (Day 9)
-**Advanced Stack Problems**
-- [ ] #739 Daily Temperatures (M) - 30 min
-- [ ] #853 Car Fleet (M) - 35 min
-- [ ] #84 Largest Rectangle in Histogram (H) - 45 min
-- [ ] **NEW**: #224 Basic Calculator (H) - 45 min
+### Thursday (Day 9) — Advanced Stack
+- [ ] #739 Daily Temperatures (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-739%5D%20Daily%20Temperatures%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Monotonic%20Stack%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #853 Car Fleet (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-853%5D%20Car%20Fleet%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Stack%20/%20Sorting%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #084 Largest Rectangle in Histogram (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-084%5D%20Largest%20Rectangle%20in%20Histogram%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Monotonic%20Stack%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #224 Basic Calculator (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-224%5D%20Basic%20Calculator%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Stack%20/%20Parsing%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] System Design: Deep dive into caching strategies
-- [ ] Behavioral: Write STAR story #3 (leadership without authority)
+- [ ] Deep dive: Caching strategies — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Deep%20dive%3A%20Caching%20strategies&body=Cache-aside%2C%20write-through%2C%20write-back%2C%20stampede%20protection)
+- [ ] Behavioral: STAR #3 (leadership without authority) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%233%20%28leadership%20without%20authority%29&body=Write%20concise%20bullets)
 
-#### Friday (Day 10)
-**Design & Practical Day**
+### Friday (Day 10) — Design & Practical
+
 ```python
 # Build: Distributed Cache
 - LRU eviction policy
@@ -179,71 +173,61 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Grafana metrics dashboard
 ```
 
-- [ ] Complete URL Shortener design (add analytics, custom URLs)
-- [ ] **NEW**: #362 Design Hit Counter (M) - 35 min
+- [ ] Complete URL Shortener design (analytics, custom URLs) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Complete%20URL%20Shortener%20design%20%28analytics%2C%20custom%20URLs%29&body=Add%20analytics%20events%2C%20custom%20aliases%2C%20abuse%20prevention)
+- [ ] #362 Design Hit Counter (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-362%5D%20Design%20Hit%20Counter%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Queue%20/%20Sliding%20Window%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Week 2 Deliverables:**
-✅ 18 problems solved (sliding window/stack patterns)
-✅ URL Shortener complete design document
-✅ Distributed cache with monitoring
-✅ 3 behavioral stories total
+**Week 2 Deliverables**
+- [ ] 18 problems solved
+- [ ] URL Shortener design doc
+- [ ] Distributed cache with monitoring
+- [ ] 3 behavioral stories total
 
----
 
-### 🗓 Week 3: Binary Search & Linked Lists
+## 🗓 Week 3 — Binary Search & Linked Lists
 **Goal: Handle pointer manipulation confidently**
 
-#### Monday (Day 11)
-**Binary Search Basics**
-- [ ] #704 Binary Search (E) - 15 min
-- [ ] #74 Search 2D Matrix (M) - 25 min
-- [ ] #875 Koko Eating Bananas (M) - 30 min
-- [ ] #153 Find Min in Rotated Array (M) - 30 min
+### Monday (Day 11) — Binary Search Basics
+- [ ] #704 Binary Search (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-704%5D%20Binary%20Search%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #074 Search a 2D Matrix (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-074%5D%20Search%20a%202D%20Matrix%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #875 Koko Eating Bananas (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-875%5D%20Koko%20Eating%20Bananas%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%20on%20Answer%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #153 Find Minimum in Rotated Array (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-153%5D%20Find%20Minimum%20in%20Rotated%20Array%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%20variants%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Read about Database Indexing (B-trees, LSM trees)
-- [ ] When to use each type?
+- [ ] Read about Database Indexing (B-trees, LSM trees) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Read%20about%20Database%20Indexing%20%28B-trees%2C%20LSM%20trees%29&body=When%20to%20use%20each%3B%20write%20amplification%3B%20range%20vs%20write-heavy)
 
-#### Tuesday (Day 12)  
-**Advanced Binary Search**
-- [ ] #33 Search in Rotated Array (M) - 30 min
-- [ ] #981 Time Based Key-Value Store (M) - 35 min
-- [ ] #4 Median of Two Sorted Arrays (H) - 45 min
-- [ ] **NEW**: #410 Split Array Largest Sum (H) - 45 min
+### Tuesday (Day 12) — Advanced Binary Search
+- [ ] #033 Search in Rotated Sorted Array (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-033%5D%20Search%20in%20Rotated%20Sorted%20Array%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%20variants%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #981 Time Based Key-Value Store (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-981%5D%20Time%20Based%20Key-Value%20Store%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%20/%20Map%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #004 Median of Two Sorted Arrays (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-004%5D%20Median%20of%20Two%20Sorted%20Arrays%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%20partitions%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #410 Split Array Largest Sum (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-410%5D%20Split%20Array%20Largest%20Sum%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Binary%20Search%20on%20Answer%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] PostgreSQL: Create indexes, run EXPLAIN ANALYZE
-- [ ] Compare query performance with/without indexes
+- [ ] PostgreSQL: Create indexes & EXPLAIN ANALYZE — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=PostgreSQL%3A%20Create%20indexes%20%26%20EXPLAIN%20ANALYZE&body=Compare%20before/after%3B%20include%20screenshots)
 
-#### Wednesday (Day 13)
-**Linked List Fundamentals**
-- [ ] #206 Reverse Linked List (E) - 20 min
-- [ ] #21 Merge Two Sorted Lists (E) - 20 min
-- [ ] #141 Linked List Cycle (E) - 20 min
-- [ ] #876 Middle of Linked List (E) - 15 min
+### Wednesday (Day 13) — Linked List Fundamentals
+- [ ] #206 Reverse Linked List (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-206%5D%20Reverse%20Linked%20List%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #021 Merge Two Sorted Lists (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-021%5D%20Merge%20Two%20Sorted%20Lists%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Pointers%20/%20Merge%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #141 Linked List Cycle (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-141%5D%20Linked%20List%20Cycle%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Floyd%27s%20Tortoise%20%26%20Hare%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #876 Middle of Linked List (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-876%5D%20Middle%20of%20Linked%20List%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Two%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Pastebin - requirements and API
-- [ ] Focus on: storage calculation, expiration strategy
+- [ ] Design Pastebin (requirements, API, storage calc) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Pastebin%20%28requirements%2C%20API%2C%20storage%20calc%29&body=Expiration%20strategy%2C%20abuse%20prevention)
 
-#### Thursday (Day 14)
-**Advanced Linked Lists**
-- [ ] #143 Reorder List (M) - 30 min
-- [ ] #19 Remove Nth Node (M) - 25 min
-- [ ] #138 Copy List with Random Pointer (M) - 35 min
-- [ ] #2 Add Two Numbers (M) - 30 min
+### Thursday (Day 14) — Advanced Linked Lists
+- [ ] #143 Reorder List (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-143%5D%20Reorder%20List%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Split%20%2B%20Reverse%20%2B%20Merge%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #019 Remove Nth Node from End of List (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-019%5D%20Remove%20Nth%20Node%20from%20End%20of%20List%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Two%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #138 Copy List with Random Pointer (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-138%5D%20Copy%20List%20with%20Random%20Pointer%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20HashMap%20or%20interleaving%20nodes%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #002 Add Two Numbers (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-002%5D%20Add%20Two%20Numbers%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Linked%20List%20%2B%20carry%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #4 (failed project learning)
-- [ ] Review this week's patterns
+- [ ] Behavioral: STAR #4 (failed project learning) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%234%20%28failed%20project%20learning%29&body=What%20changed%20next%20time%3F)
+- [ ] Review patterns of the week — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Review%20patterns%20of%20the%20week&body=Summarize%20pitfalls%20%26%20templates)
 
-#### Friday (Day 15)
-**Complex Problems + Lab**
-- [ ] #23 Merge K Sorted Lists (H) - 45 min
-- [ ] #25 Reverse Nodes in K-Group (H) - 45 min
-- [ ] #146 LRU Cache (M) - 35 min ⚠️ (Critical problem!)
+### Friday (Day 15) — Complex + Lab
+- [ ] #023 Merge k Sorted Lists (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-023%5D%20Merge%20k%20Sorted%20Lists%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Heap%20/%20Divide%20%26%20Conquer%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #025 Reverse Nodes in k-Group (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-025%5D%20Reverse%20Nodes%20in%20k-Group%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Pointers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #146 LRU Cache (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-146%5D%20LRU%20Cache%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20HashMap%20%2B%20DLL%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Message Queue with WAL
 - Implement pub/sub pattern
@@ -253,139 +237,121 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Load test with 100K messages
 ```
 
-**Week 3 Deliverables:**
-✅ 22 problems solved (binary search/linked lists)
-✅ Pastebin design complete
-✅ Message queue with persistence
-✅ Database indexing benchmarks
 
----
+**Week 3 Deliverables**
+- [ ] 22 problems solved
+- [ ] Pastebin design complete
+- [ ] Message queue with persistence
+- [ ] DB indexing benchmarks
 
-### 🗓 Week 4: Trees Introduction
+
+## 🗓 Week 4 — Trees Introduction
 **Goal: Tree traversals become second nature**
 
-#### Monday (Day 16)
-**Tree Basics - DFS**
-- [ ] #104 Maximum Depth (E) - 15 min
-- [ ] #100 Same Tree (E) - 15 min
-- [ ] #226 Invert Binary Tree (E) - 15 min
-- [ ] #572 Subtree of Another Tree (E) - 25 min
+### Monday (Day 16) — Tree Basics (DFS)
+- [ ] #104 Maximum Depth of Binary Tree (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-104%5D%20Maximum%20Depth%20of%20Binary%20Tree%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #100 Same Tree (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-100%5D%20Same%20Tree%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #226 Invert Binary Tree (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-226%5D%20Invert%20Binary%20Tree%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS/BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #572 Subtree of Another Tree (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-572%5D%20Subtree%20of%20Another%20Tree%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Chat App - Part 1 (1-on-1 messaging)
-- [ ] Focus: Message delivery, online presence
+- [ ] Design Chat App – Part 1 (1-on-1) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Chat%20App%20%E2%80%93%20Part%201%20%281-on-1%29&body=Message%20delivery%2C%20online%20presence)
 
-#### Tuesday (Day 17)
-**Tree BFS & Views**
-- [ ] #102 Binary Tree Level Order (M) - 30 min
-- [ ] #199 Binary Tree Right Side View (M) - 25 min
-- [ ] #1448 Count Good Nodes (M) - 30 min
-- [ ] #103 Binary Tree Zigzag (M) - 30 min
+### Tuesday (Day 17) — Tree BFS & Views
+- [ ] #102 Binary Tree Level Order Traversal (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-102%5D%20Binary%20Tree%20Level%20Order%20Traversal%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #199 Binary Tree Right Side View (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-199%5D%20Binary%20Tree%20Right%20Side%20View%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS/DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1448 Count Good Nodes in Binary Tree (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1448%5D%20Count%20Good%20Nodes%20in%20Binary%20Tree%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #103 Binary Tree Zigzag Level Order Traversal (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-103%5D%20Binary%20Tree%20Zigzag%20Level%20Order%20Traversal%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Implement WebSocket server for real-time chat
-- [ ] Handle connection/disconnection gracefully
+- [ ] Implement WebSocket server for real-time chat — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20WebSocket%20server%20for%20real-time%20chat&body=Handle%20connect/disconnect%3B%20heartbeats)
 
-#### Wednesday (Day 18)
-**BST Operations**
-- [ ] #98 Validate BST (M) - 30 min
-- [ ] #230 Kth Smallest in BST (M) - 25 min
-- [ ] #235 LCA of BST (M) - 25 min
-- [ ] #701 Insert into BST (M) - 30 min
+### Wednesday (Day 18) — BST Ops
+- [ ] #098 Validate Binary Search Tree (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-098%5D%20Validate%20Binary%20Search%20Tree%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%20/%20Bounds%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #230 Kth Smallest Element in a BST (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-230%5D%20Kth%20Smallest%20Element%20in%20a%20BST%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Inorder%20traversal%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #235 Lowest Common Ancestor of a BST (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-235%5D%20Lowest%20Common%20Ancestor%20of%20a%20BST%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BST%20properties%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #701 Insert into a Binary Search Tree (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-701%5D%20Insert%20into%20a%20Binary%20Search%20Tree%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BST%20insert%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Chat App - Part 2 (group chat, read receipts)
-- [ ] Message ordering guarantees
+- [ ] Design Chat App – Part 2 (groups, receipts) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Chat%20App%20%E2%80%93%20Part%202%20%28groups%2C%20receipts%29&body=Ordering%20guarantees%2C%20idempotency)
 
-#### Thursday (Day 19)
-**Tree Construction**
-- [ ] #105 Construct from Preorder/Inorder (M) - 35 min
-- [ ] #106 Construct from Inorder/Postorder (M) - 35 min
-- [ ] #297 Serialize/Deserialize Binary Tree (H) - 45 min
-- [ ] **NEW**: #863 All Nodes Distance K (M) - 35 min
+### Thursday (Day 19) — Tree Construction
+- [ ] #105 Construct Binary Tree from Preorder and Inorder Traversal (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-105%5D%20Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Recursion%20%2B%20HashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #106 Construct Binary Tree from Inorder and Postorder Traversal (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-106%5D%20Construct%20Binary%20Tree%20from%20Inorder%20and%20Postorder%20Traversal%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Recursion%20%2B%20HashMap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #297 Serialize and Deserialize Binary Tree (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-297%5D%20Serialize%20and%20Deserialize%20Binary%20Tree%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20BFS/DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #863 All Nodes Distance K in Binary Tree (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-863%5D%20All%20Nodes%20Distance%20K%20in%20Binary%20Tree%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Graph%20from%20tree%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #5 (innovation/creativity)
-- [ ] Practice explaining tree recursion out loud
+- [ ] Behavioral: STAR #5 (innovation/creativity) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%235%20%28innovation/creativity%29&body=Impact%20focus)
+- [ ] Explain tree recursion out loud — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Explain%20tree%20recursion%20out%20loud&body=Record%20yourself%3B%205%E2%80%937%20min)
 
-#### Friday (Day 20)
-**Complex Trees + Lab**
-- [ ] #124 Binary Tree Maximum Path Sum (H) - 45 min
-- [ ] #543 Diameter of Binary Tree (E) - 30 min
-- [ ] **NEW**: #1110 Delete Nodes Return Forest (M) - 35 min
+### Friday (Day 20) — Complex Trees + Lab
+- [ ] #124 Binary Tree Maximum Path Sum (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-124%5D%20Binary%20Tree%20Maximum%20Path%20Sum%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20DFS%20%2B%20carry%20sums%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #543 Diameter of Binary Tree (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-543%5D%20Diameter%20of%20Binary%20Tree%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1110 Delete Nodes And Return Forest (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1110%5D%20Delete%20Nodes%20And%20Return%20Forest%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%20%2B%20set%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Real-time Notification Service
 - WebSocket connections management
 - Redis pub/sub for fan-out
 - Delivery acknowledgments
-- Retry logic with exponential backoff
+- Retry with exponential backoff
 - Scale to 10K concurrent connections
 ```
 
-**Week 4 Deliverables:**
-✅ 20 problems solved (tree patterns mastered)
-✅ Chat application design complete
-✅ WebSocket notification service running
-✅ 5 behavioral stories documented
 
----
+**Week 4 Deliverables**
+- [ ] 20 problems solved
+- [ ] Chat application design
+- [ ] Notification service running
+- [ ] 5 behavioral stories
 
-### 🗓 Week 5: Advanced Trees & Tries
+
+## 🗓 Week 5 — Advanced Trees & Tries
 **Goal: Complex tree problems in 30 mins**
 
-#### Monday (Day 21)
-**More Tree Patterns**
-- [ ] #110 Balanced Binary Tree (E) - 20 min
-- [ ] #951 Flip Equivalent Trees (M) - 30 min
-- [ ] #236 LCA of Binary Tree (M) - 35 min
-- [ ] **NEW**: #428 Serialize N-ary Tree (H) - 40 min
+### Monday (Day 21) — More Tree Patterns
+- [ ] #110 Balanced Binary Tree (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-110%5D%20Balanced%20Binary%20Tree%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #951 Flip Equivalent Binary Trees (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-951%5D%20Flip%20Equivalent%20Binary%20Trees%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #236 Lowest Common Ancestor of a Binary Tree (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-236%5D%20Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #428 Serialize and Deserialize N-ary Tree (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-428%5D%20Serialize%20and%20Deserialize%20N-ary%20Tree%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20BFS/DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Read: Database replication strategies
-- [ ] Master-slave vs Multi-master
+- [ ] Read: DB replication strategies — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Read%3A%20DB%20replication%20strategies&body=Master-slave%20vs%20multi-master%3B%20read%20replicas)
 
-#### Tuesday (Day 22)
-**Path Sum Problems**
-- [ ] #112 Path Sum (E) - 20 min
-- [ ] #113 Path Sum II (M) - 30 min
-- [ ] #437 Path Sum III (M) - 35 min
-- [ ] #129 Sum Root to Leaf (M) - 30 min
+### Tuesday (Day 22) — Path Sum Family
+- [ ] #112 Path Sum (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-112%5D%20Path%20Sum%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #113 Path Sum II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-113%5D%20Path%20Sum%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #437 Path Sum III (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-437%5D%20Path%20Sum%20III%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Prefix%20sum%20on%20tree%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #129 Sum Root to Leaf Numbers (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-129%5D%20Sum%20Root%20to%20Leaf%20Numbers%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Set up PostgreSQL replication
-- [ ] Test failover scenarios
+- [ ] Set up PostgreSQL replication — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Set%20up%20PostgreSQL%20replication&body=Primary/replica%3B%20failover%20drill)
 
-#### Wednesday (Day 23)
-**Tries Introduction**
-- [ ] #208 Implement Trie (M) - 30 min
-- [ ] #211 Add and Search Word (M) - 35 min
-- [ ] #212 Word Search II (H) - 45 min
-- [ ] **NEW**: #588 Design In-Memory File System (H) - 45 min
+### Wednesday (Day 23) — Tries Intro
+- [ ] #208 Implement Trie (Prefix Tree) (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-208%5D%20Implement%20Trie%20%28Prefix%20Tree%29%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Trie%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #211 Design Add and Search Words Data Structure (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-211%5D%20Design%20Add%20and%20Search%20Words%20Data%20Structure%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Trie%20%2B%20wildcard%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #212 Word Search II (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-212%5D%20Word%20Search%20II%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Trie%20%2B%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #588 Design In-Memory File System (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-588%5D%20Design%20In-Memory%20File%20System%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Trie/Map%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Instagram Feed - Part 1
-- [ ] Timeline generation strategies
+- [ ] Design Instagram Feed – Part 1 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Instagram%20Feed%20%E2%80%93%20Part%201&body=Timeline%20generation%20strategies)
 
-#### Thursday (Day 24)
-**Heap/Priority Queue**
-- [ ] #703 Kth Largest Element in Stream (E) - 25 min
-- [ ] #1046 Last Stone Weight (E) - 20 min
-- [ ] #973 K Closest Points (M) - 30 min
-- [ ] #215 Kth Largest Element (M) - 30 min
+### Thursday (Day 24) — Heaps
+- [ ] #703 Kth Largest Element in a Stream (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-703%5D%20Kth%20Largest%20Element%20in%20a%20Stream%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Heap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1046 Last Stone Weight (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1046%5D%20Last%20Stone%20Weight%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Heap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #973 K Closest Points to Origin (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-973%5D%20K%20Closest%20Points%20to%20Origin%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Heap%20/%20Sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #215 Kth Largest Element in an Array (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-215%5D%20Kth%20Largest%20Element%20in%20an%20Array%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Heap%20/%20Quickselect%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #6 (mentoring others)
-- [ ] System Design: Instagram Feed - Part 2 (ranking, caching)
+- [ ] Behavioral: STAR #6 (mentoring) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%236%20%28mentoring%29&body=Specific%20outcomes)
+- [ ] Instagram Feed – Part 2 (ranking, caching) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Instagram%20Feed%20%E2%80%93%20Part%202%20%28ranking%2C%20caching%29&body=Hot%20vs%20cold%20feed%3B%20precompute)
 
-#### Friday (Day 25)
-**Complex Heaps + Lab**
-- [ ] #621 Task Scheduler (M) - 35 min
-- [ ] #355 Design Twitter (M) - 40 min
-- [ ] #295 Find Median from Data Stream (H) - 45 min
+### Friday (Day 25) — Complex Heaps + Lab
+- [ ] #621 Task Scheduler (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-621%5D%20Task%20Scheduler%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20%2B%20Heap%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #355 Design Twitter (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-355%5D%20Design%20Twitter%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Heap%20%2B%20Map%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #295 Find Median from Data Stream (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-295%5D%20Find%20Median%20from%20Data%20Stream%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Two%20heaps%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Event-Driven Feed System
 - Implement CQRS pattern
@@ -395,63 +361,54 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Monitor with Prometheus
 ```
 
-**Week 5 Deliverables:**
-✅ 22 problems solved (trees/tries/heaps)
-✅ Instagram Feed design document
-✅ Event-driven architecture working
-✅ Database replication tested
 
----
+**Week 5 Deliverables**
+- [ ] 22 problems solved
+- [ ] Instagram Feed design doc
+- [ ] Event-driven architecture working
+- [ ] DB replication tested
 
-### 🗓 Week 6: Backtracking & Review
+
+## 🗓 Week 6 — Backtracking & Review
 **Goal: Systematic approach to backtracking**
 
-#### Monday (Day 26)
-**Subsets Pattern**
-- [ ] #78 Subsets (M) - 30 min
-- [ ] #90 Subsets II (M) - 30 min
-- [ ] #77 Combinations (M) - 30 min
-- [ ] #216 Combination Sum III (M) - 30 min
+### Monday (Day 26) — Subsets Pattern
+- [ ] #078 Subsets (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-078%5D%20Subsets%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #090 Subsets II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-090%5D%20Subsets%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20de-dup%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #077 Combinations (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-077%5D%20Combinations%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #216 Combination Sum III (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-216%5D%20Combination%20Sum%20III%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Review all designs so far
-- [ ] Identify common patterns
+- [ ] Review all designs so far — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Review%20all%20designs%20so%20far&body=Identify%20bottlenecks%3B%20scaling%20options)
 
-#### Tuesday (Day 27)
-**Permutations Pattern**
-- [ ] #46 Permutations (M) - 30 min
-- [ ] #47 Permutations II (M) - 35 min
-- [ ] #31 Next Permutation (M) - 30 min ⚠️ (High-value!)
-- [ ] **NEW**: #60 Permutation Sequence (H) - 40 min
+### Tuesday (Day 27) — Permutations
+- [ ] #046 Permutations (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-046%5D%20Permutations%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #047 Permutations II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-047%5D%20Permutations%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20de-dup%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #031 Next Permutation (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-031%5D%20Next%20Permutation%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20/%20Arrays%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #060 Permutation Sequence (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-060%5D%20Permutation%20Sequence%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Math%20/%20Factoradic%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-#### Wednesday (Day 28)
-**Combination Patterns**
-- [ ] #39 Combination Sum (M) - 30 min
-- [ ] #40 Combination Sum II (M) - 35 min
-- [ ] #17 Letter Combinations (M) - 30 min
-- [ ] #22 Generate Parentheses (M) - 30 min
+### Wednesday (Day 28) — Combinations
+- [ ] #039 Combination Sum (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-039%5D%20Combination%20Sum%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #040 Combination Sum II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-040%5D%20Combination%20Sum%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20de-dup%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #017 Letter Combinations of a Phone Number (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-017%5D%20Letter%20Combinations%20of%20a%20Phone%20Number%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #022 Generate Parentheses (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-022%5D%20Generate%20Parentheses%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Twitter - Complete walkthrough
-- [ ] Focus: Timeline, trending, search
+- [ ] Design Twitter – Complete walkthrough — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Twitter%20%E2%80%93%20Complete%20walkthrough&body=Timeline%2C%20trends%2C%20search)
 
-#### Thursday (Day 29)
-**Board Problems**
-- [ ] #79 Word Search (M) - 35 min
-- [ ] #131 Palindrome Partitioning (M) - 35 min
-- [ ] #51 N-Queens (H) - 45 min
-- [ ] #52 N-Queens II (H) - 30 min
+### Thursday (Day 29) — Boards
+- [ ] #079 Word Search (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-079%5D%20Word%20Search%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #131 Palindrome Partitioning (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-131%5D%20Palindrome%20Partitioning%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #051 N-Queens (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-051%5D%20N-Queens%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20bitmasks%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #052 N-Queens II (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-052%5D%20N-Queens%20II%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20bitmasks%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #7 (handling ambiguity)
-- [ ] Mock behavioral interview with friend
+- [ ] Behavioral: STAR #7 (handling ambiguity) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%237%20%28handling%20ambiguity%29&body=Clarify%20risks%2C%20unknowns)
+- [ ] Mock behavioral interview — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Mock%20behavioral%20interview&body=Feedback%20focus)
 
-#### Friday (Day 30)
-**Review + Lab**
-- [ ] Redo 5 hardest problems from Weeks 1-5
-- [ ] Time yourself strictly
+### Friday (Day 30) — Review + Lab
+- [ ] Redo 5 hardest problems from Weeks 1–5 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Redo%205%20hardest%20problems%20from%20Weeks%201%E2%80%935&body=Timebox%20strictly%3B%20note%20new%20insights)
 
-**Practical Lab**
 ```python
 # Build: API Gateway with Circuit Breaker
 - Route to multiple services
@@ -461,77 +418,59 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Health checks and auto-recovery
 ```
 
-**Week 6 Assessment:**
-- [ ] Mock coding interview (2 problems, 45 mins)
-- [ ] Mock system design (45 mins)
+
+**Week 6 Assessment**
+- [ ] Mock coding interview (2 problems, 45m)
+- [ ] Mock system design (45m)
 - [ ] Review all behavioral stories
 
-**Phase 1 Complete! 🎉**
-- **Problems Solved**: 120+ (on track!)
-- **System Designs**: 6 complete
-- **Practical Projects**: 6 production-ready
-- **Behavioral Stories**: 7 documented
 
----
-
-## 📅 PHASE 2: ADVANCED PATTERNS (Weeks 7-12)
-*Master complex algorithms, scale systems*
-
-### 🗓 Week 7: Graphs Introduction
+## 🗓 Week 7 — Graphs Introduction
 **Goal: Graph traversals without hesitation**
 
-#### Monday (Day 31)
-**Graph Basics - DFS**
-- [ ] #200 Number of Islands (M) - 30 min
-- [ ] #695 Max Area of Island (M) - 30 min
-- [ ] #463 Island Perimeter (E) - 25 min
-- [ ] #733 Flood Fill (E) - 20 min
+### Monday (Day 31) — Graph Basics (DFS)
+- [ ] #200 Number of Islands (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-200%5D%20Number%20of%20Islands%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #695 Max Area of Island (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-695%5D%20Max%20Area%20of%20Island%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #463 Island Perimeter (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-463%5D%20Island%20Perimeter%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS/Math%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #733 Flood Fill (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-733%5D%20Flood%20Fill%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DFS/BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Uber - Part 1 (matching, location tracking)
-- [ ] Geospatial indexing (QuadTree vs H3)
+- [ ] Design Uber – Part 1 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Uber%20%E2%80%93%20Part%201&body=Matching%2C%20location%20tracking%3B%20geospatial%20index%20%28QuadTree%20vs%20H3%29)
 
-#### Tuesday (Day 32)
-**Graph BFS**
-- [ ] #994 Rotting Oranges (M) - 30 min
-- [ ] #286 Walls and Gates (M) - 35 min
-- [ ] #133 Clone Graph (M) - 30 min
-- [ ] #417 Pacific Atlantic Water (M) - 40 min
+### Tuesday (Day 32) — Graph BFS
+- [ ] #994 Rotting Oranges (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-994%5D%20Rotting%20Oranges%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #286 Walls and Gates (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-286%5D%20Walls%20and%20Gates%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #133 Clone Graph (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-133%5D%20Clone%20Graph%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS/DFS%20%2B%20Map%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #417 Pacific Atlantic Water Flow (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-417%5D%20Pacific%20Atlantic%20Water%20Flow%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS/DFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Implement QuadTree for location queries
-- [ ] Benchmark range queries
+- [ ] Implement QuadTree for location queries — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20QuadTree%20for%20location%20queries&body=Benchmark%20range%20queries)
 
-#### Wednesday (Day 33)
-**Advanced Graph Traversal**
-- [ ] #130 Surrounded Regions (M) - 35 min
-- [ ] #1091 Shortest Path Binary Matrix (M) - 35 min
-- [ ] **NEW**: #785 Is Graph Bipartite? (M) - 35 min
-- [ ] **NEW**: #399 Evaluate Division (M) - 40 min
+### Wednesday (Day 33) — Advanced Traversal
+- [ ] #130 Surrounded Regions (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-130%5D%20Surrounded%20Regions%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DFS/BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1091 Shortest Path in Binary Matrix (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1091%5D%20Shortest%20Path%20in%20Binary%20Matrix%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #785 Is Graph Bipartite? (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-785%5D%20Is%20Graph%20Bipartite%3F%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20BFS/DFS%20%2B%20coloring%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #399 Evaluate Division (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-399%5D%20Evaluate%20Division%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Graph%20%2B%20DFS/BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Uber - Part 2 (surge pricing, ETAs)
-- [ ] Driver allocation algorithms
+- [ ] Design Uber – Part 2 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Uber%20%E2%80%93%20Part%202&body=Surge%20pricing%2C%20ETAs%3B%20driver%20allocation)
 
-#### Thursday (Day 34)
-**Topological Sort**
-- [ ] #207 Course Schedule (M) - 35 min
-- [ ] #210 Course Schedule II (M) - 35 min
-- [ ] #269 Alien Dictionary (H) - 45 min ⚠️ (Critical!)
-- [ ] #444 Sequence Reconstruction (M) - 40 min
+### Thursday (Day 34) — Topological Sort
+- [ ] #207 Course Schedule (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-207%5D%20Course%20Schedule%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Topo%20sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #210 Course Schedule II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-210%5D%20Course%20Schedule%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Topo%20sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #269 Alien Dictionary (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-269%5D%20Alien%20Dictionary%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Topo%20sort%20%2B%20ordering%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #444 Sequence Reconstruction (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-444%5D%20Sequence%20Reconstruction%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Topo%20sort%20%2B%20uniqueness%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #8 (customer obsession)
-- [ ] Practice whiteboarding a graph problem
+- [ ] Behavioral: STAR #8 (customer obsession) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%238%20%28customer%20obsession%29&body=What%20changed%20for%20users%3F)
+- [ ] Whiteboard a graph problem — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Whiteboard%20a%20graph%20problem&body=Record%2010-minute%20explanation)
 
-#### Friday (Day 35)
-**Union Find + Lab**
-- [ ] #684 Redundant Connection (M) - 35 min
-- [ ] #323 Number of Connected Components (M) - 30 min
-- [ ] #261 Graph Valid Tree (M) - 35 min
-- [ ] #305 Number of Islands II (H) - 45 min
+### Friday (Day 35) — Union Find + Lab
+- [ ] #684 Redundant Connection (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-684%5D%20Redundant%20Connection%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Union%20Find%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #323 Number of Connected Components in an Undirected Graph (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-323%5D%20Number%20of%20Connected%20Components%20in%20an%20Undirected%20Graph%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Union%20Find%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #261 Graph Valid Tree (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-261%5D%20Graph%20Valid%20Tree%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Union%20Find%20/%20BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #305 Number of Islands II (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-305%5D%20Number%20of%20Islands%20II%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Union%20Find%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Location Service with H3
 - H3 hexagonal indexing
@@ -541,69 +480,60 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Scale to 1M drivers
 ```
 
-**Week 7 Deliverables:**
-✅ 20 problems solved (graph patterns)
-✅ Uber design with geospatial
-✅ Location service operational
-✅ 8 behavioral stories ready
 
----
+**Week 7 Deliverables**
+- [ ] 20 problems solved
+- [ ] Uber design with geospatial
+- [ ] Location service operational
+- [ ] 8 behavioral stories
 
-### 🗓 Week 8: Advanced Graphs & Shortest Paths
+
+## 🗓 Week 8 — Advanced Graphs & Shortest Paths
 **Goal: Dijkstra/Bellman-Ford mastery**
 
-#### Monday (Day 36)
-**Shortest Path Algorithms**
-- [ ] #743 Network Delay Time (M) - 35 min
-- [ ] #787 Cheapest Flights K Stops (M) - 40 min
-- [ ] #1514 Path with Max Probability (M) - 35 min
-- [ ] **NEW**: #815 Bus Routes (H) - 45 min
+### Monday (Day 36) — Shortest Paths
+- [ ] #743 Network Delay Time (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-743%5D%20Network%20Delay%20Time%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Dijkstra%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #787 Cheapest Flights Within K Stops (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-787%5D%20Cheapest%20Flights%20Within%20K%20Stops%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP/BFS%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1514 Path with Maximum Probability (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1514%5D%20Path%20with%20Maximum%20Probability%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Dijkstra%20%28max-heap%29%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #815 Bus Routes (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-815%5D%20Bus%20Routes%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20BFS%20on%20routes%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design YouTube - Part 1 (upload, storage)
-- [ ] Video encoding pipeline
+- [ ] Design YouTube – Part 1 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20YouTube%20%E2%80%93%20Part%201&body=Upload%2C%20storage%3B%20encoding%20pipeline)
 
-#### Tuesday (Day 37)
-**More Graph Algorithms**
-- [ ] #127 Word Ladder (H) - 45 min
-- [ ] #126 Word Ladder II (H) - 50 min
-- [ ] #332 Reconstruct Itinerary (H) - 45 min
-- [ ] **NEW**: #1192 Critical Connections (H) - 45 min
+### Tuesday (Day 37) — More Graph Algorithms
+- [ ] #127 Word Ladder (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-127%5D%20Word%20Ladder%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20BFS%20%2B%20frontier%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #126 Word Ladder II (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-126%5D%20Word%20Ladder%20II%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20BFS%20%2B%20paths%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #332 Reconstruct Itinerary (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-332%5D%20Reconstruct%20Itinerary%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Hierholzer%20/%20Eulerian%20path%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1192 Critical Connections in a Network (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1192%5D%20Critical%20Connections%20in%20a%20Network%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Tarjan%20bridges%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Set up video transcoding pipeline
-- [ ] FFmpeg + job queue
+- [ ] Set up video transcoding pipeline — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Set%20up%20video%20transcoding%20pipeline&body=FFmpeg%20%2B%20job%20queue)
 
-#### Wednesday (Day 38)
-**Minimum Spanning Tree**
-- [ ] #1584 Min Cost Connect All Points (M) - 40 min
-- [ ] #1135 Connecting Cities Min Cost (M) - 35 min
-- [ ] #1168 Optimize Water Distribution (H) - 45 min
-- [ ] **NEW**: #1489 Critical Edges MST (H) - 45 min
+### Wednesday (Day 38) — Minimum Spanning Tree
+- [ ] #1584 Min Cost to Connect All Points (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1584%5D%20Min%20Cost%20to%20Connect%20All%20Points%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Prim/Kruskal%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1135 Connecting Cities With Minimum Cost (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1135%5D%20Connecting%20Cities%20With%20Minimum%20Cost%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Kruskal%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1168 Optimize Water Distribution in a Village (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1168%5D%20Optimize%20Water%20Distribution%20in%20a%20Village%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20MST%20super%20node%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1489 Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1489%5D%20Find%20Critical%20and%20Pseudo-Critical%20Edges%20in%20Minimum%20Spanning%20Tree%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20MST%20%2B%20classification%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design YouTube - Part 2 (CDN, streaming)
-- [ ] Adaptive bitrate streaming
+- [ ] Design YouTube – Part 2 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20YouTube%20%E2%80%93%20Part%202&body=CDN%2C%20streaming%3B%20ABR)
 
-#### Thursday (Day 39)
-**1-D Dynamic Programming Start**
-- [ ] #70 Climbing Stairs (E) - 15 min
-- [ ] #746 Min Cost Climbing Stairs (E) - 20 min
-- [ ] #198 House Robber (M) - 30 min
-- [ ] #213 House Robber II (M) - 35 min
+### Thursday (Day 39) — 1‑D DP Start
+- [ ] #070 Climbing Stairs (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-070%5D%20Climbing%20Stairs%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #746 Min Cost Climbing Stairs (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-746%5D%20Min%20Cost%20Climbing%20Stairs%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #198 House Robber (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-198%5D%20House%20Robber%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #213 House Robber II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-213%5D%20House%20Robber%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%20%2B%20ring%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #9 (taking ownership)
-- [ ] System Design: YouTube recommendations
+- [ ] Behavioral: STAR #9 (ownership) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%239%20%28ownership%29&body=Specific%20outcomes)
+- [ ] YouTube: recommendations overview — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=YouTube%3A%20recommendations%20overview&body=Online/offline%2C%20candidate%20generation)
 
-#### Friday (Day 40)
-**More 1-D DP + Lab**
-- [ ] #5 Longest Palindromic Substring (M) - 35 min
-- [ ] #647 Palindromic Substrings (M) - 30 min
-- [ ] #91 Decode Ways (M) - 35 min
-- [ ] #322 Coin Change (M) - 30 min
+### Friday (Day 40) — More 1‑D DP + Lab
+- [ ] #005 Longest Palindromic Substring (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-005%5D%20Longest%20Palindromic%20Substring%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Expand%20center%20/%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #647 Palindromic Substrings (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-647%5D%20Palindromic%20Substrings%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Expand%20center%20/%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #091 Decode Ways (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-091%5D%20Decode%20Ways%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #322 Coin Change (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-322%5D%20Coin%20Change%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: CDN Cache Simulator
 - LFU cache implementation
@@ -613,69 +543,60 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Cost analysis dashboard
 ```
 
-**Week 8 Deliverables:**
-✅ 22 problems solved (graphs/DP start)
-✅ YouTube design complete
-✅ CDN simulator working
-✅ Video pipeline tested
 
----
+**Week 8 Deliverables**
+- [ ] 22 problems solved
+- [ ] YouTube design complete
+- [ ] CDN simulator working
+- [ ] Video pipeline tested
 
-### 🗓 Week 9: Dynamic Programming Mastery
+
+## 🗓 Week 9 — Dynamic Programming Mastery
 **Goal: DP clicks naturally**
 
-#### Monday (Day 41)
-**1-D DP Continued**
-- [ ] #152 Maximum Product Subarray (M) - 35 min
-- [ ] #139 Word Break (M) - 35 min
-- [ ] #300 Longest Increasing Subsequence (M) - 35 min
-- [ ] #416 Partition Equal Subset Sum (M) - 35 min
+### Monday (Day 41) — 1‑D DP Continued
+- [ ] #152 Maximum Product Subarray (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-152%5D%20Maximum%20Product%20Subarray%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%20/%20track%20min-max%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #139 Word Break (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-139%5D%20Word%20Break%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%20/%20Trie%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #300 Longest Increasing Subsequence (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-300%5D%20Longest%20Increasing%20Subsequence%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%20/%20binary%20search%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #416 Partition Equal Subset Sum (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-416%5D%20Partition%20Equal%20Subset%20Sum%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Knapsack%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Dropbox - Part 1 (sync protocol)
-- [ ] Block-level deduplication
+- [ ] Design Dropbox – Part 1 (sync protocol) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Dropbox%20%E2%80%93%20Part%201%20%28sync%20protocol%29&body=Block-level%20deduplication)
 
-#### Tuesday (Day 42)
-**Advanced 1-D DP**
-- [ ] #673 Number of LIS (M) - 40 min
-- [ ] #1143 Longest Common Subsequence (M) - 35 min
-- [ ] **NEW**: #1235 Max Profit Job Scheduling (H) - 45 min ⚠️
-- [ ] **NEW**: #1335 Min Difficulty Job Schedule (H) - 45 min
+### Tuesday (Day 42) — Advanced 1‑D DP
+- [ ] #673 Number of Longest Increasing Subsequence (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-673%5D%20Number%20of%20Longest%20Increasing%20Subsequence%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%20%2B%20counts%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1143 Longest Common Subsequence (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1143%5D%20Longest%20Common%20Subsequence%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1235 Maximum Profit in Job Scheduling (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1235%5D%20Maximum%20Profit%20in%20Job%20Scheduling%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20DP%20%2B%20binary%20search%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1335 Minimum Difficulty of a Job Schedule (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1335%5D%20Minimum%20Difficulty%20of%20a%20Job%20Schedule%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Implement Merkle tree for file sync
-- [ ] Handle conflicts
+- [ ] Implement Merkle tree for file sync — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20Merkle%20tree%20for%20file%20sync&body=Conflict%20handling)
 
-#### Wednesday (Day 43)
-**2-D DP Introduction**
-- [ ] #62 Unique Paths (M) - 25 min
-- [ ] #63 Unique Paths II (M) - 30 min
-- [ ] #64 Minimum Path Sum (M) - 30 min
-- [ ] #221 Maximal Square (M) - 35 min
+### Wednesday (Day 43) — 2‑D DP Intro
+- [ ] #062 Unique Paths (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-062%5D%20Unique%20Paths%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #063 Unique Paths II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-063%5D%20Unique%20Paths%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #064 Minimum Path Sum (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-064%5D%20Minimum%20Path%20Sum%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #221 Maximal Square (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-221%5D%20Maximal%20Square%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Dropbox - Part 2 (versioning, sharing)
-- [ ] Conflict resolution strategies
+- [ ] Design Dropbox – Part 2 (versioning, sharing) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Dropbox%20%E2%80%93%20Part%202%20%28versioning%2C%20sharing%29&body=Conflicts%2C%20permissions)
 
-#### Thursday (Day 44)
-**Classic 2-D DP**
-- [ ] #72 Edit Distance (M) - 40 min
-- [ ] #97 Interleaving String (M) - 40 min
-- [ ] #115 Distinct Subsequences (H) - 45 min
-- [ ] #10 Regular Expression Matching (H) - 45 min
+### Thursday (Day 44) — Classic 2‑D DP
+- [ ] #072 Edit Distance (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-072%5D%20Edit%20Distance%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #097 Interleaving String (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-097%5D%20Interleaving%20String%20%28M%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #115 Distinct Subsequences (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-115%5D%20Distinct%20Subsequences%20%28H%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #010 Regular Expression Matching (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-010%5D%20Regular%20Expression%20Matching%20%28H%29&body=Problem%20URL%3A%0APattern%3A%202D%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #10 (bias for action)
-- [ ] Practice DP explanation techniques
+- [ ] Behavioral: STAR #10 (bias for action) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%2310%20%28bias%20for%20action%29&body=Small%20bets)
+- [ ] Practice DP explanations — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Practice%20DP%20explanations&body=5-minute%20whiteboards)
 
-#### Friday (Day 45)
-**Complex DP + Lab**
-- [ ] #309 Best Time Buy/Sell Cooldown (M) - 40 min
-- [ ] #312 Burst Balloons (H) - 50 min
-- [ ] #329 Longest Increasing Path Matrix (H) - 45 min
-- [ ] **NEW**: #1406 Stone Game III (H) - 45 min
+### Friday (Day 45) — Complex DP + Lab
+- [ ] #309 Best Time to Buy and Sell Stock with Cooldown (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-309%5D%20Best%20Time%20to%20Buy%20and%20Sell%20Stock%20with%20Cooldown%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #312 Burst Balloons (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-312%5D%20Burst%20Balloons%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Interval%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #329 Longest Increasing Path in a Matrix (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-329%5D%20Longest%20Increasing%20Path%20in%20a%20Matrix%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20DFS%20%2B%20memo%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1406 Stone Game III (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1406%5D%20Stone%20Game%20III%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20DP%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Distributed Transaction System
 - Implement 2PC protocol
@@ -685,140 +606,121 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Transaction monitoring
 ```
 
-**Week 9 Deliverables:**
-✅ 20 problems solved (DP mastery!)
-✅ Dropbox sync design complete
-✅ Transaction system working
-✅ 10 behavioral stories
 
----
+**Week 9 Deliverables**
+- [ ] 20 problems solved
+- [ ] Dropbox design complete
+- [ ] Transaction system working
+- [ ] 10 behavioral stories
 
-### 🗓 Week 10: Intervals & Greedy
+
+## 🗓 Week 10 — Intervals & Greedy
 **Goal: Optimal solutions intuitively**
 
-#### Monday (Day 46)
-**Interval Basics**
-- [ ] #252 Meeting Rooms (E) - 20 min
-- [ ] #56 Merge Intervals (M) - 30 min
-- [ ] #57 Insert Interval (M) - 30 min
-- [ ] #435 Non-overlapping Intervals (M) - 35 min
+### Monday (Day 46) — Interval Basics
+- [ ] #252 Meeting Rooms (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-252%5D%20Meeting%20Rooms%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Intervals%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #056 Merge Intervals (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-056%5D%20Merge%20Intervals%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Intervals%20%2B%20sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #057 Insert Interval (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-057%5D%20Insert%20Interval%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Intervals%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #435 Non-overlapping Intervals (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-435%5D%20Non-overlapping%20Intervals%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20%2B%20sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Payment System - Part 1
-- [ ] Idempotency design patterns
+- [ ] Design Payment System – Part 1 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Payment%20System%20%E2%80%93%20Part%201&body=Idempotency%20design%20patterns)
 
-#### Tuesday (Day 47)
-**Advanced Intervals**
-- [ ] #253 Meeting Rooms II (M) - 35 min
-- [ ] #1851 Minimum Interval Query (H) - 45 min
-- [ ] #352 Data Stream as Disjoint Intervals (H) - 45 min
-- [ ] #759 Employee Free Time (H) - 40 min
+### Tuesday (Day 47) — Advanced Intervals
+- [ ] #253 Meeting Rooms II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-253%5D%20Meeting%20Rooms%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Heap%20%2B%20intervals%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1851 Minimum Interval to Include Each Query (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1851%5D%20Minimum%20Interval%20to%20Include%20Each%20Query%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Heap%20%2B%20sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #352 Data Stream as Disjoint Intervals (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-352%5D%20Data%20Stream%20as%20Disjoint%20Intervals%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20TreeMap/ordered%20map%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #759 Employee Free Time (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-759%5D%20Employee%20Free%20Time%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Intervals%20%2B%20merge%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Implement idempotent payment API
-- [ ] Handle double-spend prevention
+- [ ] Implement idempotent payment API — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20idempotent%20payment%20API&body=Idempotency%20keys%3B%20retries)
 
-#### Wednesday (Day 48)
-**Greedy Algorithms**
-- [ ] #53 Maximum Subarray (M) - 25 min
-- [ ] #55 Jump Game (M) - 30 min
-- [ ] #45 Jump Game II (M) - 35 min
-- [ ] #134 Gas Station (M) - 35 min
+### Wednesday (Day 48) — Greedy
+- [ ] #053 Maximum Subarray (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-053%5D%20Maximum%20Subarray%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Kadane%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #055 Jump Game (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-055%5D%20Jump%20Game%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20reach%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #045 Jump Game II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-045%5D%20Jump%20Game%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20layers%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #134 Gas Station (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-134%5D%20Gas%20Station%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Payment System - Part 2
-- [ ] Fraud detection, reconciliation
+- [ ] Payment System – Part 2 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Payment%20System%20%E2%80%93%20Part%202&body=Fraud%20detection%2C%20reconciliation)
 
-#### Thursday (Day 49)
-**More Greedy**
-- [ ] #678 Valid Parenthesis String (M) - 35 min
-- [ ] #763 Partition Labels (M) - 35 min
-- [ ] #1899 Merge Triplets (M) - 35 min
-- [ ] **NEW**: #1647 Min Deletions Unique Freq (M) - 35 min
+### Thursday (Day 49) — More Greedy
+- [ ] #678 Valid Parenthesis String (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-678%5D%20Valid%20Parenthesis%20String%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20bounds%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #763 Partition Labels (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-763%5D%20Partition%20Labels%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20partitions%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1899 Merge Triplets to Form Target Triplet (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1899%5D%20Merge%20Triplets%20to%20Form%20Target%20Triplet%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1647 Minimum Deletions to Make Character Frequencies Unique (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1647%5D%20Minimum%20Deletions%20to%20Make%20Character%20Frequencies%20Unique%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #11 (data-driven decision)
-- [ ] Mock system design interview
+- [ ] Behavioral: STAR #11 (data-driven decision) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%2311%20%28data-driven%20decision%29&body=Metrics%2C%20before/after)
+- [ ] Mock system design interview — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Mock%20system%20design%20interview&body=Timed%2045min)
 
-#### Friday (Day 50)
-**Math & Bit Manipulation**
-- [ ] #136 Single Number (E) - 15 min
-- [ ] #191 Number of 1 Bits (E) - 15 min
-- [ ] #338 Counting Bits (E) - 25 min
-- [ ] #371 Sum of Two Integers (M) - 30 min
+### Friday (Day 50) — Math & Bits + Lab
+- [ ] #136 Single Number (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-136%5D%20Single%20Number%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20XOR%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #191 Number of 1 Bits (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-191%5D%20Number%20of%201%20Bits%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Bit%20count%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #338 Counting Bits (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-338%5D%20Counting%20Bits%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20DP/bits%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #371 Sum of Two Integers (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-371%5D%20Sum%20of%20Two%20Integers%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Bitwise%20%2B%20carry%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Fraud Detection System
 - Real-time transaction scoring
-- ML model integration (simple)
-- Rule engine
-- Alert system
+- Simple ML model + rule engine
+- Alerts and triage
 - False positive analysis
 ```
 
-**Week 10 Deliverables:**
-✅ 20 problems solved (intervals/greedy)
-✅ Payment system design
-✅ Fraud detection operational
-✅ 11 behavioral stories
 
----
+**Week 10 Deliverables**
+- [ ] 20 problems solved
+- [ ] Payment system design
+- [ ] Fraud detection operational
+- [ ] 11 behavioral stories
 
-### 🗓 Week 11: Math, Geometry & Design
+
+## 🗓 Week 11 — Math, Geometry & Design
 **Goal: Handle variety confidently**
 
-#### Monday (Day 51)
-**Math Problems**
-- [ ] #202 Happy Number (E) - 20 min
-- [ ] #66 Plus One (E) - 15 min
-- [ ] #50 Pow(x, n) (M) - 30 min
-- [ ] #43 Multiply Strings (M) - 35 min
+### Monday (Day 51) — Math
+- [ ] #202 Happy Number (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-202%5D%20Happy%20Number%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Two%20pointers%20/%20set%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #066 Plus One (E) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-066%5D%20Plus%20One%20%28E%29&body=Problem%20URL%3A%0APattern%3A%20Math%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #050 Pow(x, n) (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-050%5D%20Pow%28x%2C%20n%29%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Fast%20power%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #043 Multiply Strings (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-043%5D%20Multiply%20Strings%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Simulation%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Netflix - Part 1
-- [ ] Video catalog, search
+- [ ] Design Netflix – Part 1 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Netflix%20%E2%80%93%20Part%201&body=Video%20catalog%2C%20search)
 
-#### Tuesday (Day 52)
-**Geometry & Matrix**
-- [ ] #48 Rotate Image (M) - 30 min
-- [ ] #54 Spiral Matrix (M) - 35 min
-- [ ] #73 Set Matrix Zeroes (M) - 30 min
-- [ ] **NEW**: #149 Max Points on Line (H) - 45 min
+### Tuesday (Day 52) — Geometry & Matrix
+- [ ] #048 Rotate Image (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-048%5D%20Rotate%20Image%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Matrix%20in-place%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #054 Spiral Matrix (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-054%5D%20Spiral%20Matrix%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Simulation%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #073 Set Matrix Zeroes (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-073%5D%20Set%20Matrix%20Zeroes%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20O%281%29%20space%20trick%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #149 Max Points on a Line (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-149%5D%20Max%20Points%20on%20a%20Line%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Geometry%20%2B%20hash%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Practical**
-- [ ] Implement video metadata service
-- [ ] Elasticsearch for search
+- [ ] Implement video metadata service + search — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20video%20metadata%20service%20%2B%20search&body=Elasticsearch%20basics)
 
-#### Wednesday (Day 53)
-**String Manipulation**
-- [ ] **NEW**: #68 Text Justification (H) - 45 min ⚠️
-- [ ] **NEW**: #273 Integer to English Words (H) - 40 min ⚠️
-- [ ] #6 Zigzag Conversion (M) - 30 min
-- [ ] #12 Integer to Roman (M) - 30 min
+### Wednesday (Day 53) — Strings
+- [ ] #068 Text Justification (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-068%5D%20Text%20Justification%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20/%20string%20build%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #273 Integer to English Words (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-273%5D%20Integer%20to%20English%20Words%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Decomposition%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #006 Zigzag Conversion (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-006%5D%20Zigzag%20Conversion%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Indexing%20pattern%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #012 Integer to Roman (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-012%5D%20Integer%20to%20Roman%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Greedy%20mapping%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **System Design**
-- [ ] Design Netflix - Part 2
-- [ ] Recommendation engine basics
+- [ ] Design Netflix – Part 2 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Netflix%20%E2%80%93%20Part%202&body=Recommendation%20engine%20basics)
 
-#### Thursday (Day 54)
-**Design Problems**
-- [ ] **NEW**: #528 Random Pick with Weight (M) - 35 min ⚠️
-- [ ] **NEW**: #535 Encode/Decode TinyURL (M) - 30 min
-- [ ] **NEW**: #460 LFU Cache (H) - 45 min
-- [ ] **NEW**: #1268 Search Suggestions System (M) - 35 min
+### Thursday (Day 54) — Design-y Problems
+- [ ] #528 Random Pick with Weight (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-528%5D%20Random%20Pick%20with%20Weight%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Prefix%20sums%20%2B%20binary%20search%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #535 Encode and Decode TinyURL (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-535%5D%20Encode%20and%20Decode%20TinyURL%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Hash%20%2B%20base62%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #460 LFU Cache (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-460%5D%20LFU%20Cache%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20HashMap%20%2B%20DLL%20%2B%20buckets%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #1268 Search Suggestions System (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-1268%5D%20Search%20Suggestions%20System%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Trie%20%2B%20prefix%20sort%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
 **Evening**
-- [ ] Behavioral: Write STAR story #12 (learn and be curious)
-- [ ] Practice design problem explanations
+- [ ] Behavioral: STAR #12 (learn & be curious) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%3A%20STAR%20%2312%20%28learn%20%26%20be%20curious%29&body=What%20did%20you%20try%3F)
+- [ ] Practice design explanations — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Practice%20design%20explanations&body=Focus%20on%20tradeoffs)
 
-#### Friday (Day 55)
-**Complex Problems + Lab**
-- [ ] **NEW**: #227 Basic Calculator II (M) - 40 min
-- [ ] **NEW**: #772 Basic Calculator III (H) - 50 min
-- [ ] #282 Expression Add Operators (H) - 50 min
+### Friday (Day 55) — Complex + Lab
+- [ ] #227 Basic Calculator II (M) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-227%5D%20Basic%20Calculator%20II%20%28M%29&body=Problem%20URL%3A%0APattern%3A%20Stack%20/%20parsing%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #772 Basic Calculator III (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-772%5D%20Basic%20Calculator%20III%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Stack%20/%20precedence%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
+- [ ] #282 Expression Add Operators (H) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=%5BNC-282%5D%20Expression%20Add%20Operators%20%28H%29&body=Problem%20URL%3A%0APattern%3A%20Backtracking%20%2B%20eval%0ATime%3A%20__m%0AResult%3A%20%E2%9C%85/%E2%9A%A0%EF%B8%8F/%E2%9D%8C%0AKey%20idea%3A%0APitfalls%3A%0ARedo%20on%3A%20yyyy-mm-dd)
 
-**Practical Lab**
 ```python
 # Build: Recommendation Service
 - Collaborative filtering (basic)
@@ -828,59 +730,41 @@ Create columns: Problem # | Name | Pattern | Time Taken | Optimal? | Notes | Rev
 - Performance metrics
 ```
 
-**Week 11 Deliverables:**
-✅ 20 problems solved (math/design)
-✅ Netflix design complete
-✅ Recommendation engine working
-✅ String manipulation mastery
 
----
+**Week 11 Deliverables**
+- [ ] 20 problems solved
+- [ ] Netflix design complete
+- [ ] Recommendation engine working
+- [ ] String manipulation mastery
 
-### 🗓 Week 12: Final Push & Integration
-**Goal: Peak problem-solving speed**
 
-#### Monday (Day 56)
-**Company-Specific Problems**
-Based on your target companies, pick from:
-- [ ] Google: #843 Guess the Word (H)
-- [ ] Meta: #1650 Lowest Common Ancestor III (M)
-- [ ] Amazon: #1167 Min Cost Connect Sticks (M)
-- [ ] Microsoft: #445 Add Two Numbers II (M)
+## 🗓 Week 12 — Final Push & Integration
+**Goal: Peak problem‑solving speed**
+
+### Monday (Day 56) — Company-Specific Problems
+- [ ] Pick 4 problems from target companies — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Pick%204%20problems%20from%20target%20companies&body=List%20chosen%20problems%20and%20rationale)
 
 **System Design**
-- [ ] Design WhatsApp - Complete
-- [ ] E2E encryption, delivery guarantees
+- [ ] Design WhatsApp – Complete — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20WhatsApp%20%E2%80%93%20Complete&body=E2E%20encryption%2C%20delivery%20guarantees)
 
-#### Tuesday (Day 57)
-**More Company Problems**
-- [ ] Meta: #1249 Min Remove Valid Parentheses (M)
-- [ ] Amazon: #1152 Analyze User Website Pattern (H)
-- [ ] Google: #1153 String Transforms (H)
-- [ ] Microsoft: #2344 Min Deletions Divisible (H)
+### Tuesday (Day 57) — More Company Problems
+- [ ] Pick 4 additional company-specific problems — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Pick%204%20additional%20company-specific%20problems&body=Focus%20on%20weak%20areas)
 
 **Practical**
-- [ ] Implement end-to-end encryption
-- [ ] Key exchange protocol
+- [ ] Implement end-to-end encryption demo — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Implement%20end-to-end%20encryption%20demo&body=Key%20exchange%20protocol%20sketch)
 
-#### Wednesday (Day 58)
-**Mixed Review Day**
-- [ ] Redo 5 problems you struggled with most
-- [ ] Focus on optimal solutions
-- [ ] Time strictly: Easy 15min, Medium 25min, Hard 40min
+### Wednesday (Day 58) — Mixed Review
+- [ ] Redo 5 hardest problems overall — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Redo%205%20hardest%20problems%20overall&body=Timebox%3A%20E15/M25/H40)
 
 **System Design**
-- [ ] Design Discord
-- [ ] Voice + text channels
+- [ ] Design Discord — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Design%20Discord&body=Voice%20%2B%20text%20channels%3B%20presence)
 
-#### Thursday (Day 59)
-**Mock Interview Day**
-- [ ] Morning: 2 coding problems (45 min)
-- [ ] Afternoon: System design (45 min)
-- [ ] Evening: Behavioral round (45 min)
+### Thursday (Day 59) — Mock Interview Day
+- [ ] 2 coding problems (45 min) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=2%20coding%20problems%20%2845%20min%29&body=Use%20interview%20timer)
+- [ ] System design (45 min) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=System%20design%20%2845%20min%29&body=Record%20%26%20self-review)
+- [ ] Behavioral round (45 min) — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Behavioral%20round%20%2845%20min%29&body=STAR%20delivery)
 
-#### Friday (Day 60)
-**Final Lab + Review**
-**Practical Lab**
+### Friday (Day 60) — Final Lab + Review
 ```python
 # Build: Complete Observability Stack
 - Distributed tracing (OpenTelemetry)
@@ -890,10 +774,12 @@ Based on your target companies, pick from:
 - SLO/SLI dashboards
 ```
 
+
 **Weekend Review**
-- [ ] Portfolio project polish
-- [ ] Update resume with projects
-- [ ] Plan Phase 3
+
+- [ ] Portfolio project polish — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Portfolio%20project%20polish&body=README%2C%20screenshots%2C%20demo%20video)
+- [ ] Update resume with projects — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Update%20resume%20with%20projects&body=Results%2C%20impact%2C%20metrics)
+- [ ] Plan Phase 3 — [Open issue](https://github.com/wenhanwu26/technical-study/issues/new?title=Plan%20Phase%203&body=Targets%2C%20mocks%2C%20company%20list)
 
 **Phase 2 Complete! 🎉**
 - **Total Problems**: 180+ solved
